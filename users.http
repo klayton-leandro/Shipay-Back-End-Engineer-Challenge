@@ -1,0 +1,26 @@
+### Criar usuário com senha
+POST http://localhost:8000/users
+Content-Type: application/json
+
+{
+  "name": "João Silva",
+  "email": "joao.silva@example.com",
+  "role": "admin",
+  "password": "senha123"
+}
+
+### Criar usuário sem senha (senha gerada automaticamente)
+POST http://localhost:8000/users
+Content-Type: application/json
+
+{
+  "name": "Maria Santos",
+  "email": "maria.santos@example.com",
+  "role": "user"
+}
+
+### Listar todos os usuários
+GET http://localhost:8000/users
+
+### Buscar usuário por ID
+GET http://localhost:8000/users/1
